@@ -314,7 +314,9 @@ mv gtx.out gtx.out.0
 where the .0 can be incremented accordingly if need to re-submit several times (i.e. the files associated with the initial submission will be .0, those associated with the first re-submission will be .1, etc).
 3. Re-submit exactly like the [original submission](#Submit)
 
-
+For failed jobs with errors related memory issue, memory can be adjusted at 
+1. qsub.sh: replace "mt=3G" with "mt=[X]G". Default has been changed to 8G.
+2. tableinput.R: replace "mt=3G" with "mt=[X]G". Default has been changed to 5G.
 
 ### <a name="EditConfig">Edited analysis configuration</a>
 If you have decided to change the analysis configuration, the type of change will dictate how to proceed. 
