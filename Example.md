@@ -22,7 +22,7 @@ You need to use the bash shell. To determine your current shell, run ```ps -p $$
 ## <a name="SGE">SGE</a>
 Ensure you have the SGE commands in your path by trying ```qhost```. If you get an error indicating the command is not found then add this line:
 ```
-. /GWD/bioinfo/projects/lsf/SGE/6.2/default/common/settings.sh
+. /GWD/bioinfo/projects/lsf/SGE/6.2u5/default/common/settings.sh
 ```
 to the end of the ```my.bashrc``` file in your home directory (if you don't have this file, create a text file and name it ```my.bashrc```) and then start a new session.
 
@@ -33,7 +33,10 @@ export PATH=$PATH:/GWD/bioinfo/apps/bin
 ```
 to the end of the ```my.bashrc``` file in your home directory.
 
-
+At the ```us1us0168.corpnet2.com``` terminal, run the following command once, log out and log in again.  
+```
+/GWD/appbase/common/adm/set-me-up.sh
+```
 
 # <a name="Example">Example Analysis </a>
 Note, this is a toy dataset derived from HapMap subjects so there are no concerns over security of personally-identifiable information. Further, GSK indicated in research use applications to Coriell that the samples would be used to generate whole-genome data and this data would be used for system testing so there is no expiration associated with this use of the data. All of the clinical data is simulated.
