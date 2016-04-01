@@ -140,7 +140,7 @@ This file is used to define endpoints, covariates, and variables used to define 
 
 ```descriptor``` : A longer description of the variable.
 
-```types``` : The type of variable (```character``` ```integer``` ```double``` ```factor```).
+```types``` : The type of variable (```character``` ```integer``` ```double``` ```factor``` ```logical```).
 
 ```data``` : The dataset or subset to consider, usually just ```Pheno``` since most values will come from ```Pheno.txt``` but may also be a function defining a subset like ```subset(Pheno, subset = INVID!=7)```)
 
