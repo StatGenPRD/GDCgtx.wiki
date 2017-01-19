@@ -1,0 +1,1 @@
+After association analysis, this post analysis pipeline generates merged phenotype/genotype data, regional association plot, and phenotype by genotype association plot for variants of interest (specified by user).
