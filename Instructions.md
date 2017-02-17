@@ -16,6 +16,7 @@ This document provides instructions on how to run the routine PGx analysis pipel
 	- [groups.txt](#groups)
 	- [cvlist.txt](#cvlist)
 	- [models.txt](#models)
+	- [transformations.txt](#transformations)
 	- [config.txt](#config)
 - [Run analyses](#Run)
 	- [Check setup](#Check)
@@ -182,7 +183,23 @@ This file is used to define the model for each analysis and optional contrasts.
 
 ```contrasts``` : Optional, space separated list of contrasts to consider of the form ```group1/group2``` where the ```group1``` and ```group2``` are labels defined in ```groups.txt```.
 
+```P_threshold_gwas``` : Optional, user specified p value threshold for GWAS results. Default is 5E-8 or 2.5E-8 for GWAS without or with candidate variants.
+
+```P_threshold_cv``` : Optional, user specified p value threshold for candidate variant results. Default is 0.05/2/number of analyzed candidate variants.
+
+```deps``` :  name of variables used in the model. Variables named as [Data].[var] will be added automatically.
 See the example [here](https://github.com/StatGenPRD/GDCgtx/blob/master/input/models.txt).
+
+
+### <a name="transformations">transformations.txt</a>
+This optional file is used to specify transformation of variables.
+
+```targets``` : Required, name of variable after transformation.
+
+```fun``` : Required, transformation function. Example: "zise()" for normal quantile transformation. 
+
+```deps``` :  name of variables used in the model. Variables named as [Data].[var] will be added automatically.
+See the example [here](https://github.com/StatGenPRD/GDCgtx/blob/master/input/transformations.txt).
 
 
 ### <a name="config">config.txt</a>
