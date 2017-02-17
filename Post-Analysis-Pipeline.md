@@ -1,4 +1,4 @@
-Details on running association analysis using routine PGx analysis pipeline (gtx R package) can be found [here](https://github.com/StatGenPRD/GDCgtx/wiki). After association analysis, this post analysis pipeline generates merged phenotype/genotype data, regional association plot, and phenotype by genotype association plot for variants of interest (specified by user).
+Details on running association analysis using routine PGx analysis pipeline (gtx R package) can be found [here](https://github.com/StatGenPRD/GDCgtx/wiki). After association analysis, this post-analysis pipeline generates merged phenotype/genotype data, regional association plot, and phenotype by genotype association plot for variants of interest (specified by user).
 
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
@@ -24,20 +24,19 @@ You will need to create a subfolder, ```[postanalysis]```,  under the original a
     |-- analyses: detailed results for each analysis
     |-- input: input files for association analysis
     |-- outputs: summary results, QQ and Manhatton plots for all association analysis
-    `-- [postanalysis]: new folder for post analysis inputs
+    `-- [postanalysis]: new folder for post-analysis inputs
 	        `-- [config_postanalysis.txt: required](#config)
 	        `-- [models_postanalysis.txt: required](#models)
 	        `-- [varlist.txt: required](#varlist)
 	        `-- [subjLD.txt: optional](#subjLD)
  ```
-where you will put the required input files for post analysis pipeline under  ```[postanalysis]```. 
+where you will put the required and optional input files for post analysis pipeline under  ```[postanalysis]```. Users can specify different names for the folder and input files as long as they are referenced correctly while running the post-analysis pipeline.
 
 ## <a name="InputData">Prepare input files for post analysis</a>
-
 The required and optional input files are listed below. All input files can have ```#``` prefixed comment lines.
 
 ### <a name="config">config_postanalysis.txt</a>
-This file contains all the high-level (cross-analysis) key-value options, including analysis folder, location of genetic data etc. Except ```#``` prefixed comment lines, all other non-blank lines will be interpretted as an ```=``` key-value pair like: 
+This file contains all the high-level (cross-analysis) key-value options, including analysis folder, location of genetic data etc. Except for ```#``` prefixed comment lines, all other non-blank lines will be interpretted as an ```=``` key-value pair like: 
 ```
 #absolute path to your study directory where all analyses were run
 dir=/path/to/share/StudyID/Analysis
@@ -65,9 +64,8 @@ chunkMb=7
 
 See the example [here](https://github.com/StatGenPRD/GDCgtx/blob/master/postanalysis/config_postanalysis.txt) for a full listing of accepted options.
 
-
 ### <a name="models">models_postanalysis.txt</a>
-This file is used to define the analysis, group and optional contrasts where the post analysis should be done. It is normally a subset of the input file [models.txt](https://github.com/StatGenPRD/GDCgtx/blob/master/input/models.txt) used in the original association analysis. For the given analysis, group and optinal contrasts, the association results should have been already generated in the original association analysis and saved under the default location. See the example [here](https://github.com/StatGenPRD/GDCgtx/blob/master/postanalysis/models_postanalysis.txt). 
+This file is used to define the analysis, group and optional contrasts for post-analysis. It is normally a subset of the [models.txt](https://github.com/StatGenPRD/GDCgtx/blob/master/input/models.txt) used in the original association analysis. For the given analysis, group and optinal contrasts, the association results should have been already generated and saved under the default location in the original association analysis. See the example [here](https://github.com/StatGenPRD/GDCgtx/blob/master/postanalysis/models_postanalysis.txt). 
 
 ```analysis``` : Required, the label of the analysis which has been used in reports, directories, and filenames.
 
@@ -84,7 +82,7 @@ postanalysis=/path/to/share/StudyID/Analysis/postanalysis/models_postanalysis.tx
 ```
 
 ### <a name="varlist">varlist.txt</a>
-This required file lists the variants for post-analysis. Only the first column will be read and is expected to match the ```SNP``` value from the minimac info files. Be careful to ensure these values are present in the data. Since these values are of the form ```chr:position```, you may include additional columns with other labels or comments (e.g. the second column could be rsID and the third a categorization of why the variant was selected). See the example [here](https://github.com/StatGenPRD/GDCgtx/blob/master/postanalysis/varlist.txt).
+This required file lists the variants for post-analysis and should be listed in the [models_postanalysis.txt](#models). Only the first column will be read and is expected to match the ```SNP``` value from the minimac info files. Be careful to ensure these values are present in the data. Since these values are of the form ```chr:position```, you may include additional columns with other labels or comments (e.g. the second column could be rsID and the third a categorization of why the variant was selected). See the example [here](https://github.com/StatGenPRD/GDCgtx/blob/master/postanalysis/varlist.txt).
 
 If you wish to consider a different list of variants for each analysis, you may have multiple files in which case the file names will need to be unique and ideally describe which analysis they will be used for (see the reference in above in [models_postanalysis.txt](#models)).
 
@@ -125,5 +123,5 @@ where ```data``` will contain merged phenotype and genotype files, results files
 
 
 ## <a name="Rerun">Re-running</a>
-If files under the ```data``` folder constains the correct information, you can rerun using the same command [here](#Run) where the files under ```data``` will not be re-generated and will be used to generate plots under ```plot``` folder. Otherwise, you need to delete the ```data``` folder and rerun using the same command [here](#Run). 
+If files under the ```data``` folder contains the correct information, you can rerun using the same command [here](#Run) where the files under ```data``` will not be re-generated and will be used to generate plots under ```plot``` folder. Otherwise, you need to delete the ```data``` folder and rerun using the same command [here](#Run). 
 
