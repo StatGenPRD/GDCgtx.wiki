@@ -24,11 +24,11 @@ You will need to create a subfolder, ```[postanalysis]```,  under the original a
     |-- analyses: detailed results for each analysis
     |-- input: input files for association analysis
     |-- outputs: summary results, QQ and Manhatton plots for all association analysis
-    `## [postanalysis]: new folder for post analysis inputs
-	        |-- [config_postanalysis.txt: required](#config)
-	        |-- [models_postanalysis.txt: required](#models)
-	        |-- [varlist.txt: required](#varlist)
-	        |-- [subjLD.txt: optional](#subjLD)
+    `-- [postanalysis]: new folder for post analysis inputs
+	        `-- [config_postanalysis.txt: required](#config)
+	        `-- [models_postanalysis.txt: required](#models)
+	        `-- [varlist.txt: required](#varlist)
+	        `-- [subjLD.txt: optional](#subjLD)
  ```
 where you will put the required input files for post analysis pipeline under  ```[postanalysis]```. 
 
