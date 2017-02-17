@@ -6,7 +6,7 @@ First time users should follow these instructions and run the example analysis a
 # [Analysis Pipeline Instructions](https://github.com/StatGenPRD/GDCgtx/wiki/Instructions)
 Once you have successfully run the example, you can follow these instructions to setup a real analysis.
 
-# [Post Analysis Pipeline](https://github.com/StatGenPRD/GDCgtx/wiki/Post-Analysis-Pipeline)
+# [Post Analysis Pipeline Instructions](https://github.com/StatGenPRD/GDCgtx/wiki/Post-Analysis-Pipeline)
 Based on data and results from the analysis pipeline, this post analysis pipeline generates merged phenotype/genotype data, regional association plot, and phenotype by genotype association plot for variants of interest (specified by user).
 
 # [Controlled Instance](https://github.com/StatGenPRD/GDCgtx/wiki/Controlled-Instance)
