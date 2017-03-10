@@ -12,5 +12,5 @@ Based on data and results from the analysis pipeline, this post analysis pipelin
 # [Controlled Instance](https://github.com/StatGenPRD/GDCgtx/wiki/Controlled-Instance)
 This information is mostly for administrators but may be useful as a reference to users.
 
-# [Supported statistical models](https://github.com/StatGenPRD/GDCgtx/wiki/Supported-statistical-models)
+# [Supported Statistical Models](https://github.com/StatGenPRD/GDCgtx/wiki/Supported-Statistical-Models)
 This page lists the current analysis types the pipeline supports.
