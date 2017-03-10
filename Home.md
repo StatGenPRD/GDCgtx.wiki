@@ -13,4 +13,4 @@ Based on data and results from the analysis pipeline, this post analysis pipelin
 This information is mostly for administrators but may be useful as a reference to users.
 
 # [Supported statistical models](https://github.com/StatGenPRD/GDCgtx/wiki/Supported-statistical-models)
-
+This page lists the current analysis types the pipeline supports.
