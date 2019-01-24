@@ -14,7 +14,7 @@ This document provides instructions for a first time user to setup his/her envir
 
 
 # <a name="SetupEnv">Setup environment (one-time)</a>
-Depending on your current environment setup, you may need to make the following changes before proceeding. Start by logging into ```us1us0168.corpnet2.com``` with the terminal client of your choice (e.g. putty or exceed).
+Depending on your current environment setup, you may need to make the following changes before proceeding. Start by logging into ```us1salx00635.corpnet2.com``` with the terminal client of your choice (e.g. putty or exceed).
 
 ## <a name="bash">bash shell</a>
 You need to use the bash shell. To determine your current shell, run ```ps -p $$``` and the shell will be listed under ```CMD```. If it isn't bash, you can change your default shell at https://hbu080.corpnet2.com/ChangeShell and then start a new session.
@@ -33,7 +33,7 @@ export PATH=$PATH:/GWD/bioinfo/apps/bin
 ```
 to the end of the ```my.bashrc``` file in your home directory.
 
-At the ```us1us0168.corpnet2.com``` terminal, run the following command once, log out and log in again.  
+At the ```us1salx00635.corpnet2.com``` terminal, run the following command once, log out and log in again.  
 ```
 /GWD/appbase/common/adm/set-me-up.sh
 ```
