@@ -80,7 +80,7 @@ If there are missing files, please check with an administrator to restore these 
 ## <a name="Run">Run test</a>
 Submit this command to run the test
 ```
-/GWD/appbase/projects/statgen/GXapp/G-P_assoc_pipeline/GDCgtx/qsub.sh Example Email /GWD/appbase/projects/statgen/GXapp/G-P_assoc_pipeline/GDCgtx/ABC123456/Analysis
+/GWD/appbase/projects/statgen/GXapp/G-P_assoc_pipeline/GDCgtx/qsub_slurm.sh Example Email /GWD/appbase/projects/statgen/GXapp/G-P_assoc_pipeline/GDCgtx/ABC123456/Analysis
 ```
 Replacing ```Email``` with your e-mail address. This example is small so analysis should finish within a few minutes, no need to monitor progress.
 
