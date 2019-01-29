@@ -47,12 +47,12 @@ Check to confirm the directory structure looks like this:
 > tree /GWD/appbase/projects/statgen/GXapp/G-P_assoc_pipeline/GDCgtx/ABC123456  /GWD/appbase/projects/statgen/GXapp/G-P_assoc_pipeline/GDCgtx/input
 /GWD/appbase/projects/statgen/GXapp/G-P_assoc_pipeline/GDCgtx/ABC123456
 |-- Analysis
-|   `-- input -> /GWD/appbase/projects/statgen/GXapp/G-P_assoc_pipeline/GDCgtx/input
-`-- AnalysisReadyData
+|   |-- input -> /GWD/appbase/projects/statgen/GXapp/G-P_assoc_pipeline/GDCgtx/input
+|-- AnalysisReadyData
     |-- genotypes
     |   |-- ABC123456-pca.eigenvec
-    |   `-- ABC123456-pca.eigenvec.all10
-    `-- imputed-20120314
+    |   |-- ABC123456-pca.eigenvec.all10
+    |-- imputed-20120314
         |-- Imputed_HLAalleles_AllSubjects_Additive.dose.gz
         |-- Imputed_HLAalleles_AllSubjects_Additive.info.gz
         |-- chr21chunk3.dose.gz
@@ -60,7 +60,7 @@ Check to confirm the directory structure looks like this:
         |-- chr22chunk3.dose.gz
         |-- chr22chunk3.info.gz
         |-- chr22chunk4.dose.gz
-        `-- chr22chunk4.info.gz
+        |-- chr22chunk4.info.gz
 /GWD/appbase/projects/statgen/GXapp/G-P_assoc_pipeline/GDCgtx/input
 |-- Pheno.txt
 |-- config.txt
@@ -69,7 +69,7 @@ Check to confirm the directory structure looks like this:
 |-- groups.txt
 |-- models.txt
 |-- pop.txt
-`-- variables.txt
+|-- variables.txt
 
 5 directories, 18 files
 ```
