@@ -17,10 +17,10 @@ This document provides instructions for a first time user to setup his/her envir
 Depending on your current environment setup, you may need to make the following changes before proceeding. Start by logging into ```us1salx00635.corpnet2.com``` with the terminal client of your choice (e.g. putty or exceed).
 
 ## <a name="bash">bash shell</a>
-You need to use the bash shell. To determine your current shell, run ```ps -p $$``` and the shell will be listed under ```CMD```. If it isn't bash, you can change your default shell at https://hbu080.corpnet2.com/ChangeShell and then start a new session.
+You need to use the bash shell. To determine your current shell, run ```ps -p $$``` and the shell will be listed under ```CMD```.
 
-## <a name="SGE">SGE</a>
-Ensure you have the SGE commands in your path by trying ```qhost```. If you get an error indicating the command is not found then add this line:
+## <a name="slurm">slurm</a>
+Ensure you have the slurm commands in your path by trying ```squeue```. If you get an error indicating the command is not found then add this line:
 ```
 . /GWD/bioinfo/projects/lsf/SGE/6.2u5/default/common/settings.sh
 ```
