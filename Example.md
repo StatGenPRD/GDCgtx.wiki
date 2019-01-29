@@ -22,7 +22,7 @@ You need to use the bash shell. To determine your current shell, run ```ps -p $$
 ## <a name="slurm">slurm</a>
 Ensure you have the slurm commands in your path by trying ```squeue```. If you get an error indicating the command is not found then add this line:
 ```
-. /GWD/bioinfo/projects/lsf/SGE/6.2u5/default/common/settings.sh
+export PATH=$PATH:/usr/local/slurm/bin
 ```
 to the end of the ```my.bashrc``` file in your home directory (if you don't have this file, create a text file and name it ```my.bashrc```) and then start a new session.
 
